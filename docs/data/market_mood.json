@@ -1,29 +1,29 @@
 {
-  "as_of": "2026-11-30",
-  "universe_sentiment": 0.042,
+  "as_of": "2026-12-01",
+  "universe_sentiment": 0.0631,
   "top_bullish": [
-    "RIVN",
-    "GME",
-    "LCID"
+    "ABNB",
+    "PLTR",
+    "SMCI"
   ],
   "top_bearish": [
-    "QQQ",
-    "ABNB",
-    "AMC"
+    "RIVN",
+    "NIO",
+    "GME"
   ],
   "upcoming_earnings": [],
   "sector_heatmap": {
-    "tech": 1.0,
-    "consumer": 0.75,
-    "software": 0.8,
-    "meme": 1.0,
-    "semis": 0.222,
-    "industrial": 1.0,
-    "crypto": 1.0,
+    "tech": 0.167,
+    "consumer": 0.25,
+    "software": 0.2,
+    "meme": 0.0,
+    "semis": 0.0,
+    "industrial": 0.0,
+    "crypto": 0.0,
     "media": 1.0,
-    "fintech": 0.667,
-    "financials": 1.0,
-    "auto": 0.75,
-    "etf": 0.5
+    "fintech": 0.333,
+    "financials": 0.0,
+    "auto": 0.5,
+    "etf": 0.0
   }
 }
