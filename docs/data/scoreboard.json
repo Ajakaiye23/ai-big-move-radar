@@ -2,270 +2,270 @@
   "best": [
     {
       "ticker": "SMCI",
-      "hit_rate": 0.6241,
-      "n": 133
+      "hit_rate": 0.6269,
+      "n": 134
     },
     {
       "ticker": "SHOP",
-      "hit_rate": 0.5814,
-      "n": 129
+      "hit_rate": 0.5846,
+      "n": 130
     },
     {
       "ticker": "PLTR",
-      "hit_rate": 0.5659,
-      "n": 129
+      "hit_rate": 0.5615,
+      "n": 130
     },
     {
       "ticker": "MU",
-      "hit_rate": 0.5489,
-      "n": 133
+      "hit_rate": 0.5522,
+      "n": 134
     },
     {
       "ticker": "AMD",
-      "hit_rate": 0.5303,
-      "n": 132
+      "hit_rate": 0.5338,
+      "n": 133
     }
   ],
   "worst": [
     {
       "ticker": "COST",
-      "hit_rate": 0.2164,
-      "n": 134
+      "hit_rate": 0.2222,
+      "n": 135
     },
     {
       "ticker": "WMT",
-      "hit_rate": 0.2164,
-      "n": 134
+      "hit_rate": 0.2222,
+      "n": 135
     },
     {
       "ticker": "DIS",
-      "hit_rate": 0.209,
-      "n": 134
+      "hit_rate": 0.2074,
+      "n": 135
     },
     {
       "ticker": "JPM",
-      "hit_rate": 0.2015,
-      "n": 134
+      "hit_rate": 0.2074,
+      "n": 135
     },
     {
       "ticker": "AAPL",
-      "hit_rate": 0.1908,
-      "n": 131
+      "hit_rate": 0.197,
+      "n": 132
     }
   ],
   "streaks": {
-    "AAPL": 0,
-    "ABNB": 2,
-    "ADBE": 0,
-    "AMC": 0,
-    "AMD": 2,
+    "AAPL": 1,
+    "ABNB": 3,
+    "ADBE": 1,
+    "AMC": 1,
+    "AMD": 3,
     "AMZN": 0,
-    "ARM": 2,
-    "AVGO": 2,
-    "BA": 0,
-    "COIN": 0,
-    "COST": 0,
-    "CRM": 0,
-    "CSCO": 0,
+    "ARM": 3,
+    "AVGO": 3,
+    "BA": 1,
+    "COIN": 1,
+    "COST": 1,
+    "CRM": 1,
+    "CSCO": 1,
     "DIS": 0,
-    "GME": 0,
-    "GOOGL": 0,
-    "HOOD": 2,
-    "INTC": 3,
-    "JPM": 0,
-    "LCID": 3,
-    "META": 0,
-    "MRVL": 2,
+    "GME": 1,
+    "GOOGL": 1,
+    "HOOD": 0,
+    "INTC": 4,
+    "JPM": 1,
+    "LCID": 0,
+    "META": 1,
+    "MRVL": 3,
     "MSFT": 0,
-    "MSTR": 0,
-    "MU": 2,
+    "MSTR": 1,
+    "MU": 3,
     "NFLX": 0,
-    "NIO": 2,
-    "NVDA": 7,
-    "ORCL": 7,
-    "PLTR": 2,
-    "PYPL": 0,
-    "QCOM": 0,
-    "QQQ": 2,
-    "RIVN": 0,
-    "SHOP": 0,
-    "SMCI": 6,
-    "SOFI": 5,
-    "SPY": 0,
-    "TSLA": 0,
-    "UBER": 0,
-    "WMT": 0
+    "NIO": 3,
+    "NVDA": 8,
+    "ORCL": 8,
+    "PLTR": 0,
+    "PYPL": 1,
+    "QCOM": 1,
+    "QQQ": 3,
+    "RIVN": 1,
+    "SHOP": 1,
+    "SMCI": 7,
+    "SOFI": 6,
+    "SPY": 1,
+    "TSLA": 1,
+    "UBER": 1,
+    "WMT": 1
   },
   "top_streak": {
     "ticker": "NVDA",
-    "len": 7
+    "len": 8
   },
-  "aggregate_hit_rate": 0.1415,
-  "n_reconciled": 3803,
+  "aggregate_hit_rate": 0.1414,
+  "n_reconciled": 3811,
   "per_ticker": {
     "AAPL": {
-      "hit_rate": 0.1908,
-      "n": 131
-    },
-    "ABNB": {
-      "hit_rate": 0.3488,
-      "n": 129
-    },
-    "ADBE": {
-      "hit_rate": 0.3534,
-      "n": 133
-    },
-    "AMC": {
-      "hit_rate": 0.5078,
-      "n": 128
-    },
-    "AMD": {
-      "hit_rate": 0.5303,
+      "hit_rate": 0.197,
       "n": 132
     },
-    "AMZN": {
-      "hit_rate": 0.3083,
+    "ABNB": {
+      "hit_rate": 0.3538,
+      "n": 130
+    },
+    "ADBE": {
+      "hit_rate": 0.3582,
+      "n": 134
+    },
+    "AMC": {
+      "hit_rate": 0.5116,
+      "n": 129
+    },
+    "AMD": {
+      "hit_rate": 0.5338,
       "n": 133
+    },
+    "AMZN": {
+      "hit_rate": 0.306,
+      "n": 134
     },
     "ARM": {
-      "hit_rate": 0.4609,
-      "n": 128
+      "hit_rate": 0.4651,
+      "n": 129
     },
     "AVGO": {
-      "hit_rate": 0.2857,
-      "n": 133
+      "hit_rate": 0.291,
+      "n": 134
     },
     "BA": {
+      "hit_rate": 0.2815,
+      "n": 135
+    },
+    "COIN": {
+      "hit_rate": 0.5231,
+      "n": 130
+    },
+    "COST": {
+      "hit_rate": 0.2222,
+      "n": 135
+    },
+    "CRM": {
+      "hit_rate": 0.3358,
+      "n": 134
+    },
+    "CSCO": {
+      "hit_rate": 0.3358,
+      "n": 134
+    },
+    "DIS": {
+      "hit_rate": 0.2074,
+      "n": 135
+    },
+    "GME": {
       "hit_rate": 0.2761,
       "n": 134
     },
-    "COIN": {
-      "hit_rate": 0.5194,
-      "n": 129
-    },
-    "COST": {
-      "hit_rate": 0.2164,
-      "n": 134
-    },
-    "CRM": {
-      "hit_rate": 0.3308,
-      "n": 133
-    },
-    "CSCO": {
-      "hit_rate": 0.3308,
-      "n": 133
-    },
-    "DIS": {
-      "hit_rate": 0.209,
-      "n": 134
-    },
-    "GME": {
-      "hit_rate": 0.2707,
-      "n": 133
-    },
     "GOOGL": {
-      "hit_rate": 0.2707,
-      "n": 133
+      "hit_rate": 0.2761,
+      "n": 134
     },
     "HOOD": {
-      "hit_rate": 0.4031,
-      "n": 129
+      "hit_rate": 0.4,
+      "n": 130
     },
     "INTC": {
-      "hit_rate": 0.5113,
-      "n": 133
-    },
-    "JPM": {
-      "hit_rate": 0.2015,
+      "hit_rate": 0.5149,
       "n": 134
     },
+    "JPM": {
+      "hit_rate": 0.2074,
+      "n": 135
+    },
     "LCID": {
-      "hit_rate": 0.4496,
-      "n": 129
+      "hit_rate": 0.4462,
+      "n": 130
     },
     "META": {
-      "hit_rate": 0.3281,
-      "n": 128
+      "hit_rate": 0.3333,
+      "n": 129
     },
     "MRVL": {
-      "hit_rate": 0.5113,
-      "n": 133
+      "hit_rate": 0.5149,
+      "n": 134
     },
     "MSFT": {
-      "hit_rate": 0.2748,
-      "n": 131
-    },
-    "MSTR": {
-      "hit_rate": 0.4135,
-      "n": 133
-    },
-    "MU": {
-      "hit_rate": 0.5489,
-      "n": 133
-    },
-    "NFLX": {
-      "hit_rate": 0.2331,
-      "n": 133
-    },
-    "NIO": {
-      "hit_rate": 0.3101,
-      "n": 129
-    },
-    "NVDA": {
-      "hit_rate": 0.2879,
+      "hit_rate": 0.2727,
       "n": 132
     },
-    "ORCL": {
-      "hit_rate": 0.3835,
-      "n": 133
+    "MSTR": {
+      "hit_rate": 0.4179,
+      "n": 134
     },
-    "PLTR": {
-      "hit_rate": 0.5659,
-      "n": 129
+    "MU": {
+      "hit_rate": 0.5522,
+      "n": 134
     },
-    "PYPL": {
-      "hit_rate": 0.3256,
-      "n": 129
-    },
-    "QCOM": {
-      "hit_rate": 0.4511,
-      "n": 133
-    },
-    "QQQ": {
+    "NFLX": {
       "hit_rate": 0.2313,
       "n": 134
     },
-    "RIVN": {
-      "hit_rate": 0.4496,
-      "n": 129
+    "NIO": {
+      "hit_rate": 0.3154,
+      "n": 130
     },
-    "SHOP": {
-      "hit_rate": 0.5814,
-      "n": 129
-    },
-    "SMCI": {
-      "hit_rate": 0.6241,
+    "NVDA": {
+      "hit_rate": 0.2932,
       "n": 133
     },
+    "ORCL": {
+      "hit_rate": 0.3881,
+      "n": 134
+    },
+    "PLTR": {
+      "hit_rate": 0.5615,
+      "n": 130
+    },
+    "PYPL": {
+      "hit_rate": 0.3308,
+      "n": 130
+    },
+    "QCOM": {
+      "hit_rate": 0.4552,
+      "n": 134
+    },
+    "QQQ": {
+      "hit_rate": 0.237,
+      "n": 135
+    },
+    "RIVN": {
+      "hit_rate": 0.4538,
+      "n": 130
+    },
+    "SHOP": {
+      "hit_rate": 0.5846,
+      "n": 130
+    },
+    "SMCI": {
+      "hit_rate": 0.6269,
+      "n": 134
+    },
     "SOFI": {
-      "hit_rate": 0.3566,
-      "n": 129
+      "hit_rate": 0.3615,
+      "n": 130
     },
     "SPY": {
-      "hit_rate": 0.2687,
-      "n": 134
+      "hit_rate": 0.2741,
+      "n": 135
     },
     "TSLA": {
-      "hit_rate": 0.3788,
-      "n": 132
+      "hit_rate": 0.3835,
+      "n": 133
     },
     "UBER": {
-      "hit_rate": 0.2791,
-      "n": 129
+      "hit_rate": 0.2846,
+      "n": 130
     },
     "WMT": {
-      "hit_rate": 0.2164,
-      "n": 134
+      "hit_rate": 0.2222,
+      "n": 135
     }
   }
 }
