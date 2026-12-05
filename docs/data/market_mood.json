@@ -1,27 +1,27 @@
 {
-  "as_of": "2026-12-03",
-  "universe_sentiment": -0.0767,
+  "as_of": "2026-12-04",
+  "universe_sentiment": -0.2565,
   "top_bullish": [
-    "ADBE",
+    "HOOD",
     "RIVN",
-    "LCID"
+    "CSCO"
   ],
   "top_bearish": [
-    "HOOD",
-    "SOFI",
-    "DIS"
+    "LCID",
+    "GME",
+    "BA"
   ],
   "upcoming_earnings": [],
   "sector_heatmap": {
-    "tech": 0.833,
-    "consumer": 0.25,
-    "software": 1.0,
+    "tech": 0.667,
+    "consumer": 0.5,
+    "software": 0.8,
     "meme": 1.0,
-    "semis": 0.222,
+    "semis": 0.444,
     "industrial": 1.0,
     "crypto": 1.0,
     "media": 1.0,
-    "fintech": 0.333,
+    "fintech": 1.0,
     "financials": 1.0,
     "auto": 0.5,
     "etf": 1.0
