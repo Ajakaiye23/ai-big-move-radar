@@ -1,25 +1,25 @@
 {
-  "as_of": "2026-12-08",
-  "universe_sentiment": -0.0347,
+  "as_of": "2026-12-09",
+  "universe_sentiment": -0.0656,
   "top_bullish": [
-    "GME",
-    "CRM",
-    "HOOD"
+    "ORCL",
+    "ARM",
+    "PYPL"
   ],
   "top_bearish": [
-    "NIO",
-    "UBER",
-    "NVDA"
+    "GME",
+    "ADBE",
+    "WMT"
   ],
   "upcoming_earnings": [],
   "sector_heatmap": {
-    "tech": 1.0,
+    "tech": 0.833,
     "consumer": 1.0,
-    "software": 0.8,
+    "software": 0.6,
     "meme": 1.0,
-    "semis": 0.889,
+    "semis": 0.556,
     "industrial": 1.0,
-    "crypto": 0.5,
+    "crypto": 1.0,
     "media": 1.0,
     "fintech": 1.0,
     "financials": 1.0,
