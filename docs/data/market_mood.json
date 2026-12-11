@@ -1,25 +1,25 @@
 {
-  "as_of": "2026-12-09",
-  "universe_sentiment": -0.0656,
+  "as_of": "2026-12-10",
+  "universe_sentiment": -0.1264,
   "top_bullish": [
-    "ORCL",
+    "WMT",
     "ARM",
-    "PYPL"
+    "BA"
   ],
   "top_bearish": [
-    "GME",
-    "ADBE",
-    "WMT"
+    "NIO",
+    "LCID",
+    "DIS"
   ],
   "upcoming_earnings": [],
   "sector_heatmap": {
     "tech": 0.833,
     "consumer": 1.0,
-    "software": 0.6,
+    "software": 0.8,
     "meme": 1.0,
-    "semis": 0.556,
+    "semis": 0.667,
     "industrial": 1.0,
-    "crypto": 1.0,
+    "crypto": 0.5,
     "media": 1.0,
     "fintech": 1.0,
     "financials": 1.0,
