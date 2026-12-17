@@ -1,23 +1,23 @@
 {
-  "as_of": "2026-12-14",
-  "universe_sentiment": -0.0628,
+  "as_of": "2026-12-15",
+  "universe_sentiment": -0.0435,
   "top_bullish": [
-    "AMD",
-    "PYPL",
-    "PLTR"
+    "LCID",
+    "AMZN",
+    "GME"
   ],
   "top_bearish": [
-    "BA",
-    "AMC",
-    "ARM"
+    "NIO",
+    "MRVL",
+    "COIN"
   ],
   "upcoming_earnings": [],
   "sector_heatmap": {
     "tech": 1.0,
     "consumer": 1.0,
-    "software": 1.0,
+    "software": 0.8,
     "meme": 1.0,
-    "semis": 1.0,
+    "semis": 0.778,
     "industrial": 1.0,
     "crypto": 1.0,
     "media": 1.0,
