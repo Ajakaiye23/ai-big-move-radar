@@ -1,29 +1,29 @@
 {
-  "as_of": "2026-12-17",
-  "universe_sentiment": 0.045,
+  "as_of": "2026-12-21",
+  "universe_sentiment": 0.0306,
   "top_bullish": [
-    "ARM",
+    "ABNB",
     "SMCI",
-    "SOFI"
+    "NIO"
   ],
   "top_bearish": [
-    "PYPL",
-    "COST",
-    "GME"
+    "ARM",
+    "CRM",
+    "NFLX"
   ],
   "upcoming_earnings": [],
   "sector_heatmap": {
-    "tech": 0.333,
-    "consumer": 0.25,
-    "software": 0.6,
+    "tech": 0.5,
+    "consumer": 0.5,
+    "software": 1.0,
     "meme": 0.0,
-    "semis": 0.111,
-    "industrial": 1.0,
+    "semis": 0.222,
+    "industrial": 0.0,
     "crypto": 0.0,
-    "media": 0.0,
-    "fintech": 0.0,
-    "financials": 1.0,
-    "auto": 0.0,
-    "etf": 0.5
+    "media": 0.5,
+    "fintech": 0.333,
+    "financials": 0.0,
+    "auto": 0.5,
+    "etf": 1.0
   }
 }
