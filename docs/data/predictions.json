@@ -72,9 +72,9 @@
         0.0,
         0.0,
         0.0,
-        0.0772,
+        0.0438,
         0.1123,
-        0.1277
+        0.0981
       ],
       "hit_rate": 0.1931,
       "n_predictions": 145,
@@ -84,8 +84,8 @@
         "\u2191 mkt_vol_10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0134,
-      "earnings_in": 36,
+      "expected_move": 0.0099,
+      "earnings_in": 35,
       "earnings_date": "2027-01-27"
     },
     {
@@ -162,8 +162,8 @@
         "\u2191 sent_surprise"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0212,
-      "earnings_in": 50,
+      "expected_move": 0.0175,
+      "earnings_in": 49,
       "earnings_date": "2027-02-10"
     },
     {
@@ -222,7 +222,7 @@
         0.0,
         0.0,
         0.0,
-        -0.3247,
+        -0.3272,
         -0.587,
         -0.4135,
         -0.3651,
@@ -240,8 +240,8 @@
         "\u2193 sent_roll10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0255,
-      "earnings_in": 78,
+      "expected_move": 0.0197,
+      "earnings_in": 77,
       "earnings_date": "2027-03-10"
     },
     {
@@ -307,8 +307,8 @@
         0.0,
         0.0,
         0.0,
-        0.1544,
-        0.0241
+        0.0,
+        0.0983
       ],
       "hit_rate": 0.2993,
       "n_predictions": 147,
@@ -318,8 +318,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0168,
-      "earnings_in": 43,
+      "expected_move": 0.0118,
+      "earnings_in": 42,
       "earnings_date": "2027-02-03"
     },
     {
@@ -384,9 +384,9 @@
         0.0,
         0.0,
         0.0,
-        0.0651,
+        0.2914,
         -0.0228,
-        -0.0742
+        -0.0531
       ],
       "hit_rate": 0.3061,
       "n_predictions": 147,
@@ -396,8 +396,8 @@
         "\u2191 mkt_vol_10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0229,
-      "earnings_in": 70,
+      "expected_move": 0.0199,
+      "earnings_in": 69,
       "earnings_date": "2027-03-02"
     },
     {
@@ -455,7 +455,7 @@
         0.0,
         0.0,
         0.0,
-        0.1136,
+        0.502,
         -0.1599,
         -0.1144,
         -0.5174,
@@ -474,8 +474,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.029,
-      "earnings_in": 63,
+      "expected_move": 0.0225,
+      "earnings_in": 62,
       "earnings_date": "2027-02-23"
     },
     {
@@ -532,8 +532,8 @@
         0.0,
         0.0,
         0.0,
-        0.075,
-        0.2949,
+        0.0,
+        0.3733,
         0.1744,
         0.0039,
         0.2194,
@@ -542,7 +542,7 @@
         -0.0096,
         0.1181,
         0.0578,
-        -0.0101
+        0.0332
       ],
       "hit_rate": 0.3265,
       "n_predictions": 147,
@@ -552,8 +552,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0252,
-      "earnings_in": 49,
+      "expected_move": 0.021,
+      "earnings_in": 48,
       "earnings_date": "2027-02-09"
     },
     {
@@ -630,8 +630,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0801,
-      "earnings_in": 62,
+      "expected_move": 0.067,
+      "earnings_in": 61,
       "earnings_date": "2027-02-22"
     },
     {
@@ -696,9 +696,9 @@
         0.0,
         0.0,
         0.0,
-        -0.0494,
-        -0.0052,
-        0.0029
+        0.0,
+        0.1593,
+        -0.0212
       ],
       "hit_rate": 0.338,
       "n_predictions": 142,
@@ -708,8 +708,8 @@
         "\u2191 MACD"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0195,
-      "earnings_in": 35,
+      "expected_move": 0.0137,
+      "earnings_in": 34,
       "earnings_date": "2027-01-26"
     },
     {
@@ -765,8 +765,8 @@
         0.0,
         0.0,
         0.0,
-        -0.5451,
-        -0.1535,
+        0.0,
+        -0.1081,
         -0.0145,
         -0.1342,
         -0.0896,
@@ -776,7 +776,7 @@
         -0.0239,
         -0.2674,
         0.0313,
-        -0.3538
+        -0.3417
       ],
       "hit_rate": 0.2313,
       "n_predictions": 147,
@@ -786,8 +786,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0242,
-      "earnings_in": 30,
+      "expected_move": 0.0189,
+      "earnings_in": 29,
       "earnings_date": "2027-01-21"
     },
     {
@@ -852,9 +852,9 @@
         0.0,
         0.0,
         0.0,
-        0.0603,
+        0.7367,
         -0.1505,
-        0.0045
+        0.0235
       ],
       "hit_rate": 0.4082,
       "n_predictions": 147,
@@ -864,8 +864,8 @@
         "\u2191 mkt_vol_10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0379,
-      "earnings_in": 76,
+      "expected_move": 0.0308,
+      "earnings_in": 75,
       "earnings_date": "2027-03-08"
     },
     {
@@ -924,15 +924,15 @@
         0.0,
         0.0,
         0.0,
-        0.0998,
-        0.2028,
+        0.0,
+        -0.076,
         -0.219,
         0.3127,
         0.2962,
         0.3523,
         0.0347,
         -0.0436,
-        0.3303
+        0.3217
       ],
       "hit_rate": 0.5594,
       "n_predictions": 143,
@@ -942,8 +942,8 @@
         "\u2191 mkt_vol_10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0316,
-      "earnings_in": 41,
+      "expected_move": 0.0262,
+      "earnings_in": 40,
       "earnings_date": "2027-02-01"
     },
     {
@@ -1006,11 +1006,11 @@
         0.0,
         0.0,
         0.0,
-        -0.3478,
-        -0.2641,
+        0.0,
+        -0.3003,
         -0.0996,
         -0.3456,
-        -0.0395
+        -0.1003
       ],
       "hit_rate": 0.2432,
       "n_predictions": 148,
@@ -1020,7 +1020,7 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0076
+      "expected_move": 0.0092
     },
     {
       "ticker": "RIVN",
@@ -1067,8 +1067,8 @@
       ],
       "sentiment": 0.2666,
       "sentiment_spark": [
-        0.122,
-        -0.2162,
+        0.0,
+        -0.2598,
         -0.6027,
         -0.6378,
         0.379,
@@ -1086,7 +1086,7 @@
         0.0809,
         -0.0736,
         -0.0982,
-        0.2666
+        0.3017
       ],
       "hit_rate": 0.4476,
       "n_predictions": 143,
@@ -1096,8 +1096,8 @@
         "\u2191 sent_surprise"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0476,
-      "earnings_in": 50,
+      "expected_move": 0.0358,
+      "earnings_in": 49,
       "earnings_date": "2027-02-10"
     },
     {
@@ -1145,8 +1145,8 @@
       ],
       "sentiment": 0.1987,
       "sentiment_spark": [
-        0.879,
-        0.357,
+        0.0,
+        0.2791,
         0.0333,
         0.2575,
         0.0607,
@@ -1164,7 +1164,7 @@
         0.795,
         0.6194,
         0.3195,
-        0.1987
+        0.27
       ],
       "hit_rate": 0.5524,
       "n_predictions": 143,
@@ -1174,8 +1174,8 @@
         "\u2191 sent_roll10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0394,
-      "earnings_in": 49,
+      "expected_move": 0.0337,
+      "earnings_in": 48,
       "earnings_date": "2027-02-09"
     },
     {
@@ -1230,7 +1230,7 @@
         0.0,
         0.0,
         0.0,
-        -0.5388,
+        0.0,
         -0.3965,
         -0.4946,
         -0.5221,
@@ -1242,7 +1242,7 @@
         -0.2826,
         0.4241,
         -0.4837,
-        0.2508
+        0.2365
       ],
       "hit_rate": 0.6054,
       "n_predictions": 147,
@@ -1252,8 +1252,8 @@
         "\u2191 sent_surprise"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0473,
-      "earnings_in": 41,
+      "expected_move": 0.041,
+      "earnings_in": 40,
       "earnings_date": "2027-02-01"
     },
     {
@@ -1306,13 +1306,13 @@
         0.0,
         0.0,
         0.0,
-        -0.4226,
+        -0.444,
         0.2965,
         -0.486,
         -0.4501,
         -0.2572,
-        -0.3698,
-        -0.2618,
+        -0.414,
+        -0.2283,
         -0.2387,
         -0.2107,
         -0.3038,
@@ -1330,8 +1330,8 @@
         "\u2191 mkt_vol_10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0348,
-      "earnings_in": 37,
+      "expected_move": 0.0277,
+      "earnings_in": 36,
       "earnings_date": "2027-01-28"
     },
     {
@@ -1396,9 +1396,9 @@
         0.0,
         0.0,
         0.0,
-        -0.1325,
+        0.0,
         -0.2668,
-        -0.1111
+        -0.1223
       ],
       "hit_rate": 0.2635,
       "n_predictions": 148,
@@ -1408,7 +1408,7 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0058
+      "expected_move": 0.0061
     },
     {
       "ticker": "AMC",
@@ -1474,7 +1474,7 @@
         0.2617,
         0.1553,
         0.0053,
-        0.6309
+        0.4036
       ],
       "hit_rate": 0.493,
       "n_predictions": 142,
@@ -1484,7 +1484,7 @@
         "\u2191 sentiment"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0581
+      "expected_move": 0.0546
     },
     {
       "ticker": "AMD",
@@ -1547,10 +1547,10 @@
         0.0,
         0.0,
         0.0,
-        0.4144,
-        0.3243,
+        0.0,
+        0.3534,
         -0.1211,
-        -0.3426
+        -0.3269
       ],
       "hit_rate": 0.5342,
       "n_predictions": 146,
@@ -1560,8 +1560,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0372,
-      "earnings_in": 41,
+      "expected_move": 0.0271,
+      "earnings_in": 40,
       "earnings_date": "2027-02-01"
     },
     {
@@ -1613,7 +1613,7 @@
         0.0,
         0.0,
         0.0,
-        0.228,
+        0.1395,
         0.1598,
         0.3118,
         0.0176,
@@ -1628,7 +1628,7 @@
         0.1723,
         0.5533,
         0.4242,
-        -0.0355
+        -0.1373
       ],
       "hit_rate": 0.4648,
       "n_predictions": 142,
@@ -1638,8 +1638,8 @@
         "\u2191 mkt_vol_10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0501,
-      "earnings_in": 43,
+      "expected_move": 0.0394,
+      "earnings_in": 42,
       "earnings_date": "2027-02-03"
     },
     {
@@ -1699,14 +1699,14 @@
         0.0,
         0.0,
         0.0,
-        0.0325,
+        0.0169,
         0.3173,
         -0.3425,
         -0.0877,
         -0.0669,
-        0.2203,
+        0.2202,
         0.0818,
-        -0.094
+        -0.0579
       ],
       "hit_rate": 0.2635,
       "n_predictions": 148,
@@ -1716,8 +1716,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0236,
-      "earnings_in": 34,
+      "expected_move": 0.0179,
+      "earnings_in": 33,
       "earnings_date": "2027-01-25"
     },
     {
@@ -1778,13 +1778,13 @@
         0.0,
         0.0,
         0.0,
-        -0.3993,
-        -0.1142,
+        0.0,
+        -0.283,
         -0.48,
         -0.1278,
         -0.1704,
         -0.2137,
-        -0.119
+        -0.1283
       ],
       "hit_rate": 0.5175,
       "n_predictions": 143,
@@ -1794,8 +1794,8 @@
         "\u2193 sent_roll5"
       ],
       "earnings_day": 0,
-      "expected_move": 0.049,
-      "earnings_in": 42,
+      "expected_move": 0.0487,
+      "earnings_in": 41,
       "earnings_date": "2027-02-02"
     },
     {
@@ -1855,14 +1855,14 @@
         0.0,
         0.0,
         0.0,
-        -0.0057,
-        0.1581,
+        0.0,
+        0.0989,
         -0.0544,
         0.0513,
         0.417,
         -0.2588,
         0.2798,
-        0.1334
+        0.0922
       ],
       "hit_rate": 0.2095,
       "n_predictions": 148,
@@ -1872,8 +1872,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0138,
-      "earnings_in": 72,
+      "expected_move": 0.0108,
+      "earnings_in": 71,
       "earnings_date": "2027-03-04"
     },
     {
@@ -1924,7 +1924,7 @@
         0.0,
         0.0,
         0.0,
-        0.0304,
+        -0.0364,
         0.1802,
         0.2643,
         0.5078,
@@ -1935,12 +1935,12 @@
         0.139,
         0.0024,
         0.0374,
-        0.2367,
+        0.2732,
         0.2441,
         -0.3149,
         -0.0587,
         0.1514,
-        -0.0406
+        0.0681
       ],
       "hit_rate": 0.2027,
       "n_predictions": 148,
@@ -1950,8 +1950,8 @@
         "\u2191 mkt_vol_10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0173,
-      "earnings_in": 41,
+      "expected_move": 0.0137,
+      "earnings_in": 40,
       "earnings_date": "2027-02-01"
     },
     {
@@ -2010,7 +2010,7 @@
         -0.8478,
         -0.1702,
         0.2769,
-        -0.3049,
+        -0.3112,
         -0.1979,
         -0.4213,
         -0.3468,
@@ -2028,7 +2028,7 @@
         "\u2193 ma20_ratio"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0322
+      "expected_move": 0.0251
     },
     {
       "ticker": "GOOGL",
@@ -2093,8 +2093,8 @@
         0.0,
         0.0,
         0.0,
-        0.1904,
-        0.0179
+        0.0,
+        -0.0044
       ],
       "hit_rate": 0.2857,
       "n_predictions": 147,
@@ -2104,8 +2104,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0183,
-      "earnings_in": 42,
+      "expected_move": 0.0143,
+      "earnings_in": 41,
       "earnings_date": "2027-02-02"
     },
     {
@@ -2161,7 +2161,7 @@
         0.0,
         0.0,
         0.0,
-        -0.4304,
+        -0.4622,
         -0.369,
         0.1326,
         0.1656,
@@ -2182,8 +2182,8 @@
         "\u2191 ret_3"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0448,
-      "earnings_in": 48,
+      "expected_move": 0.0397,
+      "earnings_in": 47,
       "earnings_date": "2027-02-08"
     },
     {
@@ -2244,13 +2244,13 @@
         0.0,
         0.0,
         0.0,
-        -0.2349,
-        -0.1478,
-        0.0624,
+        0.0,
+        0.0,
+        -0.1213,
         -0.0332,
         0.0354,
         -0.168,
-        -0.1343
+        -0.1084
       ],
       "hit_rate": 0.517,
       "n_predictions": 147,
@@ -2260,8 +2260,8 @@
         "\u2193 sent_surprise"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0455,
-      "earnings_in": 29,
+      "expected_move": 0.038,
+      "earnings_in": 28,
       "earnings_date": "2027-01-20"
     },
     {
@@ -2323,12 +2323,12 @@
         0.0,
         0.0,
         0.0,
-        0.1358,
-        -0.1203,
+        0.0,
+        -0.0898,
         -0.1841,
         0.0121,
         -0.1541,
-        -0.2
+        -0.1872
       ],
       "hit_rate": 0.2095,
       "n_predictions": 148,
@@ -2338,8 +2338,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.015,
-      "earnings_in": 23,
+      "expected_move": 0.0128,
+      "earnings_in": 22,
       "earnings_date": "2027-01-14"
     },
     {
@@ -2398,15 +2398,15 @@
         0.0,
         0.0,
         0.0,
-        0.036,
-        -0.1224,
+        0.0,
+        -0.9535,
         0.0893,
         0.3372,
         -0.0424,
         0.4045,
         -0.1668,
         -0.2809,
-        0.1918
+        0.1503
       ],
       "hit_rate": 0.5102,
       "n_predictions": 147,
@@ -2416,8 +2416,8 @@
         "\u2191 ret_5"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0447,
-      "earnings_in": 71,
+      "expected_move": 0.0418,
+      "earnings_in": 70,
       "earnings_date": "2027-03-03"
     },
     {
@@ -2483,8 +2483,8 @@
         0.0,
         0.0,
         0.0,
-        0.2043,
-        -0.099
+        0.0,
+        -0.1463
       ],
       "hit_rate": 0.2828,
       "n_predictions": 145,
@@ -2494,8 +2494,8 @@
         "\u2191 mkt_vol_10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0177,
-      "earnings_in": 35,
+      "expected_move": 0.0124,
+      "earnings_in": 34,
       "earnings_date": "2027-01-26"
     },
     {
@@ -2561,8 +2561,8 @@
         0.0,
         0.0,
         0.0,
-        0.3084,
-        0.0023
+        0.0,
+        -0.0429
       ],
       "hit_rate": 0.551,
       "n_predictions": 147,
@@ -2572,8 +2572,8 @@
         "\u2191 vol_20"
       ],
       "earnings_day": 0,
-      "expected_move": 0.038,
-      "earnings_in": 84,
+      "expected_move": 0.0287,
+      "earnings_in": 83,
       "earnings_date": "2027-03-16"
     },
     {
@@ -2640,7 +2640,7 @@
         0.0684,
         0.1537,
         -0.8279,
-        0.4817
+        0.525
       ],
       "hit_rate": 0.3357,
       "n_predictions": 143,
@@ -2650,8 +2650,8 @@
         "\u2191 sentiment"
       ],
       "earnings_day": 0,
-      "expected_move": 0.1018,
-      "earnings_in": 76,
+      "expected_move": 0.0855,
+      "earnings_in": 75,
       "earnings_date": "2027-03-08"
     },
     {
@@ -2718,7 +2718,7 @@
         0.0,
         0.0,
         0.0,
-        -0.161
+        0.0
       ],
       "hit_rate": 0.3082,
       "n_predictions": 146,
@@ -2728,8 +2728,8 @@
         "\u2191 vol_20"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0304,
-      "earnings_in": 63,
+      "expected_move": 0.0212,
+      "earnings_in": 62,
       "earnings_date": "2027-02-23"
     },
     {
@@ -2806,8 +2806,8 @@
         "\u2193 sent_surprise"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0235,
-      "earnings_in": 42,
+      "expected_move": 0.0165,
+      "earnings_in": 41,
       "earnings_date": "2027-02-02"
     },
     {
@@ -2858,8 +2858,8 @@
         0.0,
         0.0,
         0.0,
-        -0.959,
-        0.1773,
+        0.0,
+        0.4178,
         0.2314,
         0.1075,
         0.0408,
@@ -2874,7 +2874,7 @@
         0.2144,
         0.2751,
         -0.2965,
-        0.0571
+        -0.0068
       ],
       "hit_rate": 0.4762,
       "n_predictions": 147,
@@ -2884,8 +2884,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0332,
-      "earnings_in": 42,
+      "expected_move": 0.031,
+      "earnings_in": 41,
       "earnings_date": "2027-02-02"
     },
     {
@@ -2950,9 +2950,9 @@
         0.0,
         0.0,
         0.0,
-        -0.1473,
-        0.0072,
-        0.0967
+        0.0,
+        0.0,
+        0.0597
       ],
       "hit_rate": 0.3699,
       "n_predictions": 146,
@@ -2962,8 +2962,8 @@
         "\u2191 mkt_vol_10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0241,
-      "earnings_in": 35,
+      "expected_move": 0.0175,
+      "earnings_in": 34,
       "earnings_date": "2027-01-26"
     },
     {
@@ -3022,15 +3022,15 @@
         0.0,
         0.0,
         0.0,
-        0.1421,
-        -0.1523,
+        0.0,
+        -0.0574,
         -0.2588,
         -0.2281,
         -0.0881,
         0.1331,
         -0.197,
         0.3234,
-        0.0223
+        -0.0094
       ],
       "hit_rate": 0.2867,
       "n_predictions": 143,
@@ -3040,8 +3040,8 @@
         "\u2191 bearish share"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0248,
-      "earnings_in": 42,
+      "expected_move": 0.0195,
+      "earnings_in": 41,
       "earnings_date": "2027-02-02"
     },
     {
@@ -3100,8 +3100,8 @@
         0.0,
         0.0,
         0.0,
-        -0.1383,
-        0.2713,
+        0.0,
+        0.2404,
         -0.0228,
         -0.1076,
         -0.04,
@@ -3118,8 +3118,8 @@
         "\u2191 mkt_vol_10"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0161,
-      "earnings_in": 58,
+      "expected_move": 0.0132,
+      "earnings_in": 57,
       "earnings_date": "2027-02-18"
     },
     {
@@ -3171,6 +3171,7 @@
         -0.3367,
         -0.5609,
         -0.2437,
+        -0.199,
         0.0,
         0.0,
         0.0,
@@ -3185,8 +3186,7 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        -0.055
+        -0.1239
       ],
       "hit_rate": 0.415,
       "n_predictions": 147,
@@ -3196,11 +3196,11 @@
         "\u2191 vol_20"
       ],
       "earnings_day": 0,
-      "expected_move": 0.0729,
-      "earnings_in": 43,
+      "expected_move": 0.0636,
+      "earnings_in": 42,
       "earnings_date": "2027-02-03"
     }
   ],
   "disclaimer": "Experimental volatility radar \u2014 flags stocks likely to make an outsized move (either direction). Not a buy signal, not financial advice.",
-  "updated_at": "2026-12-22T03:28:07.963957+00:00"
+  "updated_at": "2026-12-23T02:31:32.411563+00:00"
 }
