@@ -1,27 +1,27 @@
 {
-  "as_of": "2026-12-24",
-  "universe_sentiment": 0.0584,
+  "as_of": "2026-12-28",
+  "universe_sentiment": -0.0834,
   "top_bullish": [
-    "RIVN",
-    "DIS",
-    "MRVL"
+    "MSTR",
+    "CSCO",
+    "SOFI"
   ],
   "top_bearish": [
-    "SOFI",
-    "NFLX",
-    "ADBE"
+    "ARM",
+    "LCID",
+    "SMCI"
   ],
   "upcoming_earnings": [],
   "sector_heatmap": {
     "tech": 1.0,
     "consumer": 1.0,
-    "software": 0.4,
-    "meme": 0.0,
+    "software": 0.8,
+    "meme": 0.5,
     "semis": 0.222,
     "industrial": 1.0,
-    "crypto": 0.0,
+    "crypto": 0.5,
     "media": 1.0,
-    "fintech": 0.667,
+    "fintech": 1.0,
     "financials": 1.0,
     "auto": 0.5,
     "etf": 1.0
