@@ -1,29 +1,29 @@
 {
-  "as_of": "2026-12-28",
-  "universe_sentiment": -0.0834,
+  "as_of": "2026-12-29",
+  "universe_sentiment": -0.1224,
   "top_bullish": [
-    "MSTR",
-    "CSCO",
-    "SOFI"
+    "PYPL",
+    "LCID",
+    "COST"
   ],
   "top_bearish": [
-    "ARM",
-    "LCID",
+    "AMC",
+    "PLTR",
     "SMCI"
   ],
   "upcoming_earnings": [],
   "sector_heatmap": {
-    "tech": 1.0,
     "consumer": 1.0,
-    "software": 0.8,
     "meme": 0.5,
-    "semis": 0.222,
     "industrial": 1.0,
-    "crypto": 0.5,
+    "crypto": 1.0,
     "media": 1.0,
     "fintech": 1.0,
     "financials": 1.0,
-    "auto": 0.5,
-    "etf": 1.0
+    "auto": 0.333,
+    "software": 0.5,
+    "etf": 1.0,
+    "semis": 1.0,
+    "tech": 1.0
   }
 }
